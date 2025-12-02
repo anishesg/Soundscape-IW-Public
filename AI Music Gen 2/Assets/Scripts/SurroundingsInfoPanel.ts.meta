@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/df3a9c1c-4d6b-4213-a168-08c8a87409b8>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 0bf2eb33-922d-4540-8446-aa5dca2cb443
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 0bf2eb33-922d-4540-8446-aa5dca2cb443
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> a0f3c349-6833-45c8-953f-6f2182887d5c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/a0f3c349-6833-45c8-953f-6f2182887d5c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: ec602726-1f2f-454a-898b-9e1d4c2ce29b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    _locationText: false
+    _panelObject: false
+    _vibeText: false
+    _weatherText: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - _locationText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      _weatherText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      _vibeText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      _panelObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Component.Text _locationText
+    - // @input Component.Text _weatherText
+    - // @input Component.Text _vibeText
+    - // @input SceneObject _panelObject

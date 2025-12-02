@@ -1,0 +1,10 @@
+quart
+python-dotenv
+openai
+requests
+pydantic
+yt-dlp
+ffmpeg-python
+werkzeug<3.0.0
+hypercorn
+

@@ -1,0 +1,12 @@
+[phases.setup]
+# System packages needed by the backend:
+# - ffmpeg: for audio postprocessing (yt-dlp + ffmpeg-python)
+# - nodejs: JavaScript runtime required by yt-dlp for YouTube extraction
+nixPkgs = ["ffmpeg", "nodejs"]
+
+[phases.install]
+cmds = ["pip install -r requirements.txt"]
+
+[start]
+cmd = "cd backend && hypercorn main:app --bind 0.0.0.0:$PORT"
+

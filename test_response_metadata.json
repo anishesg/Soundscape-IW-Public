@@ -1,0 +1,37 @@
+{
+  "display_title": "Autumn Leaves - Bill Evans",
+  "location_data": {
+    "city": "Princeton",
+    "country": "United States",
+    "formatted_address": "12-16 Witherspoon St, Princeton, NJ 08542, USA",
+    "state": "New Jersey"
+  },
+  "song_recommendation": {
+    "artist": "Bill Evans",
+    "genre": "Jazz",
+    "mood": "Reflective and Warm",
+    "reasoning": "With the chilly, cloudy weather enveloping Princeton, 'Autumn Leaves' by Bill Evans provides a perfect blend of jazz and piano that aligns with the user's preference for chill, reflective music. The evocative piano work captures the contemplative mood created by the overcast sky, allowing a warm, introspective moment amidst the cold.",
+    "song_title": "Autumn Leaves"
+  },
+  "weather_data": {
+    "cloud_cover": 90,
+    "condition": "CLOUDY",
+    "description": "Cloudy",
+    "feels_like": -2,
+    "humidity": 53,
+    "is_daytime": false,
+    "precipitation_probability": 0,
+    "pressure": 1027.04,
+    "temperature": 0.4,
+    "temperature_unit": "CELSIUS",
+    "time_zone": "America/New_York",
+    "uv_index": 0,
+    "visibility": 16,
+    "visibility_unit": "KILOMETERS",
+    "wind_direction": "NORTH_NORTHEAST",
+    "wind_gust": 13,
+    "wind_speed": 8,
+    "wind_speed_unit": "KILOMETERS_PER_HOUR"
+  },
+  "audio_base64_length": 11520000
+}

@@ -1,0 +1,43 @@
+# Cursor Rules for Soundscape Project
+
+## MCP Server Configuration
+
+The project uses the Snap Lens Studio MCP server for Lens Studio integration.
+
+MCP Server Configuration:
+```json
+{
+  "servers": {
+    "lens-studio": {
+      "headers": {
+        "Authorization": "Bearer -GxBwQnMPFmbxwmi1Noq7aBVKI-tqj4ewM8jpOC4vtQicGQFG5YJzjXNsDFShXtR"
+      },
+      "type": "http",
+      "url": "http://localhost:8732/mcp"
+    }
+  }
+}
+```
+
+## Project Structure
+
+- Backend API: Python/Quart server in `/backend` directory
+- Snap Lens Studio Project: Located in `/Users/anishkataria/Downloads/Spectacles-Sample-main/AI Music Gen`
+- Backend provides `/analyze` endpoint that:
+  - Receives image and coordinates
+  - Gets location data from Google APIs
+  - Gets weather data from Google Weather API
+  - Analyzes image with OpenAI GPT-4 Vision
+  - Recommends a song
+  - Downloads MP3 file from YouTube
+
+## Testing MCP Server
+
+To test the MCP server connection:
+```bash
+curl -X POST -H "Authorization: Bearer -GxBwQnMPFmbxwmi1Noq7aBVKI-tqj4ewM8jpOC4vtQicGQFG5YJzjXNsDFShXtR" \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' \
+  http://localhost:8732/mcp
+```
+
